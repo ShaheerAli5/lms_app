@@ -1,16 +1,50 @@
-# lms_app
+# Mini LMS — Offline Learning Management System
 
-A new Flutter project.
+A role-based Flutter learning management prototype for teachers and students, storing application data locally using Hive.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Teacher and student role selection and account screens
+- Course list and dashboard workflows
+- Teacher management of assignments, quizzes and presentations
+- Student quiz attempts and assignment submissions
+- Hive-backed local storage and built-in sample course data
 
-A few resources to get you started if this is your first Flutter project:
+## Technology stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter · Dart · Hive · hive_flutter · intl
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Getting started
+
+### Prerequisites
+
+- Flutter SDK and Dart compatible with [the project manifest](pubspec.yaml) (Dart constraint: `^3.10.1`).
+- A supported device/emulator and the required platform development tools.
+
+### Run locally
+
+```bash
+git clone https://github.com/ShaheerAli5/lms_app.git
+cd lms_app
+flutter pub get
+flutter run
+```
+
+### Development checks
+
+```bash
+flutter analyze
+flutter test
+```
+
+## Code overview
+
+- [`lib/pages/`](lib/pages/)
+- [`lib/models/`](lib/models/)
+- [`lib/services/database_service.dart`](lib/services/database_service.dart)
+
+## Project status
+
+Offline-first prototype; data is local to the device and sample accounts/course data are not a production authentication or multi-user synchronization service.
+
+Setup commands are provided as a development guide; a build or live deployment has not been verified as part of this documentation update.
